@@ -1,0 +1,11 @@
+let a=12,b=6;
+let sum=a+b;
+let sub=a-b;
+let mul=a*b;
+let dic=a/b;
+let mod=a%b;
+console.log("Sum is "+sum);
+console.log("Subtraction is "+sub);
+console.log("Multiplication is "+mul);
+console.log("Division is "+dic);
+console.log("Modulus is "+mod);

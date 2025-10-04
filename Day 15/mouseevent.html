@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mouse events</title>
+</head>
+<body>
+    <button id="sj">hello</button>
+</body>
+<script>
+    //click
+    let btn=document.getElementById("sj");
+    btn.addEventListener("click",(event)=>{
+        btn.textContent="hi";
+        console.log("button clicked");
+    });
+
+    //hover
+    btn.addEventListener("mouseover",(event)=>{
+        btn.style.backgroundColor="red";
+        console.log("hovered");
+    });
+
+    //mouseout
+    btn.addEventListener("mouseout",(event)=>{
+        btn.style.backgroundColor="white";
+        console.log("mouse out");
+    });
+
+</script>
+</html>
